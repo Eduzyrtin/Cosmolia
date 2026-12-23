@@ -1,0 +1,61 @@
+# ── Plantilla común (HERRAMIENTAS/plantillas/gitignore). No editar este bloque en el proyecto: se cambia en la plantilla. ──
+
+# Gradle y Android Studio
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.DS_Store
+Thumbs.db
+
+# Claves de firma (nunca al repositorio)
+keystore.properties
+*.jks
+*.keystore
+
+# Salidas de release (aab/apk, mapping, símbolos nativos): se generan en local y se suben a Play/GitHub a mano
+/app/release/
+*.apk
+*.aab
+*.apks
+*.idsig
+native-debug-symbols.zip
+
+# Vídeos de las declaraciones de Play Console (se suben a YouTube)
+*.mp4
+
+# Restos de agentes y herramientas
+/.artifacts/
+
+# Valores locales de prueba
+/test-defaults.properties
+
+# ── Propio de Cosmolia ──
+# Caché de Godot (importaciones)
+.godot/
+# Exportaciones y lo que se prepara para publicar
+builds/
+publicar/
+# Capturas locales de pruebas (las del README y la ficha están en docs/media y fastlane)
+capturas/
+juego/Desktop
+# Compilados: en GitHub solo van las fuentes
+*.exe
+*.x86_64
+*.pck
+*.dpk
+*.zip
+*.wasm
+*.so
+*.dll
+*.dylib
+*.o
+*.obj
+# Temporales
+*.tmp
+*.bak

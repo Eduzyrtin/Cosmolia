@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="46" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 05 — Controles PC (Windows / Linux)</text>
+  <text x="40" y="72" fill="#8b98a8" font-size="15">Teclado como entrada principal; ratón opcional. Misma capa de entrada abstracta que Android.</text>
+
+  <!-- keyboard -->
+  <g transform="translate(120,130)">
+    <rect x="0" y="0" width="640" height="250" rx="14" fill="#101830" stroke="#2a3550" stroke-width="2"/>
+    <!-- keys -->
+    <g font-size="14" fill="#dfe6ee" text-anchor="middle">
+      <!-- W -->
+      <rect x="250" y="30" width="56" height="56" rx="8" fill="#16203d" stroke="#ff7a29" stroke-width="2"/>
+      <text x="278" y="64">W</text>
+      <!-- arrow up -->
+      <rect x="314" y="30" width="56" height="56" rx="8" fill="#16203d" stroke="#ff7a29" stroke-width="2"/>
+      <path d="M342,48 L352,66 L332,66 Z" fill="#ff7a29"/>
+      <!-- A S D -->
+      <rect x="186" y="94" width="56" height="56" rx="8" fill="#16203d" stroke="#9ad1ff" stroke-width="2"/>
+      <text x="214" y="128">A</text>
+      <rect x="250" y="94" width="56" height="56" rx="8" fill="#0b1026" stroke="#2a3550"/>
+      <text x="278" y="128" fill="#8b98a8">S</text>
+      <rect x="314" y="94" width="56" height="56" rx="8" fill="#16203d" stroke="#9ad1ff" stroke-width="2"/>
+      <text x="342" y="128">D</text>
+      <!-- arrows left/right -->
+      <rect x="410" y="94" width="56" height="56" rx="8" fill="#16203d" stroke="#9ad1ff" stroke-width="2"/>
+      <path d="M446,110 L430,122 L446,134 Z" fill="#9ad1ff"/>
+      <rect x="474" y="94" width="56" height="56" rx="8" fill="#16203d" stroke="#9ad1ff" stroke-width="2"/>
+      <path d="M494,110 L510,122 L494,134 Z" fill="#9ad1ff"/>
+      <!-- Esc / R -->
+      <rect x="40" y="30" width="80" height="40" rx="8" fill="#16203d" stroke="#2a3550"/>
+      <text x="80" y="56" fill="#8b98a8">Esc</text>
+      <rect x="40" y="94" width="80" height="56" rx="8" fill="#16203d" stroke="#2a3550"/>
+      <text x="80" y="128" fill="#8b98a8">R</text>
+    </g>
+    <!-- labels -->
+    <g font-size="13" fill="#8b98a8">
+      <text x="278" y="200" text-anchor="middle">empuje</text>
+      <text x="342" y="200" text-anchor="middle">empuje</text>
+      <text x="214" y="200" text-anchor="middle">izq</text>
+      <text x="342" y="222" text-anchor="middle" fill="#8b98a8">der</text>
+      <text x="80" y="200" text-anchor="middle">pausa</text>
+      <text x="80" y="222" text-anchor="middle" fill="#8b98a8">reintentar</text>
+    </g>
+  </g>
+
+  <g font-size="14" fill="#8b98a8">
+    <text x="120" y="430">• W / ↑ = empuje (mantener).  A / ← y D / → = girar (torque).</text>
+    <text x="120" y="454">• Esc = pausa.  R = reintentar tras el choque.</text>
+    <text x="120" y="478">• La capa `entrada.gd` unifica teclado/táctil en tres acciones: empuje, girar_izq, girar_der.</text>
+  </g>
+</svg>

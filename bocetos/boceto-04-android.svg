@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="46" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 04 — Controles Android (apaisado)</text>
+  <text x="40" y="72" fill="#8b98a8" font-size="15">Botones táctiles grandes (≥48 dp), empuje con mantener pulsado. Zonas seguras para el pulgar.</text>
+
+  <!-- phone landscape -->
+  <g transform="translate(120,120)">
+    <rect x="0" y="0" width="640" height="320" rx="26" fill="#0b1026" stroke="#2a3550" stroke-width="3"/>
+    <!-- screen -->
+    <rect x="14" y="14" width="612" height="292" rx="14" fill="#101830"/>
+    <!-- world hint -->
+    <rect x="14" y="250" width="612" height="56" fill="#1c2438"/>
+    <path d="M320,120 L334,160 L334,210 L306,210 L306,160 Z" fill="#dfe6ee"/>
+    <path d="M312,210 L320,250 L328,210 Z" fill="#ff7a29"/>
+
+    <!-- left steer buttons -->
+    <g>
+      <circle cx="80" cy="250" r="40" fill="#16203d" stroke="#2a3550" stroke-width="2"/>
+      <path d="M92,236 L72,250 L92,264 Z" fill="#9ad1ff"/>
+      <circle cx="180" cy="250" r="40" fill="#16203d" stroke="#2a3550" stroke-width="2"/>
+      <path d="M168,236 L188,250 L168,264 Z" fill="#9ad1ff"/>
+      <text x="130" y="308" fill="#8b98a8" font-size="13" text-anchor="middle">girar ← / →</text>
+    </g>
+
+    <!-- thrust button (right, big) -->
+    <g>
+      <circle cx="540" cy="230" r="58" fill="#3a1c08" stroke="#ff7a29" stroke-width="3"/>
+      <path d="M540,196 L556,236 L524,236 Z" fill="#ff7a29"/>
+      <text x="540" y="300" fill="#ff7a29" font-size="14" text-anchor="middle">EMPUJE (mantener)</text>
+    </g>
+
+    <!-- pause -->
+    <g>
+      <rect x="560" y="26" width="52" height="34" rx="8" fill="#16203d" stroke="#2a3550"/>
+      <rect x="576" y="36" width="6" height="14" fill="#9ad1ff"/>
+      <rect x="588" y="36" width="6" height="14" fill="#9ad1ff"/>
+    </g>
+  </g>
+
+  <g font-size="14" fill="#8b98a8">
+    <text x="120" y="480">• Empuje = mantener pulsado; soltar = corte motor (gravetat empuja hacia abajo).</text>
+    <text x="120" y="504">• Girar aplica un par/torque; cuidado con inclinarse demasiado cerca del suelo.</text>
+    <text x="120" y="528">• Opcional: vibración al avisar de combustible bajo o proximidad al suelo.</text>
+  </g>
+</svg>

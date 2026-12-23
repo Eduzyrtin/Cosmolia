@@ -1,0 +1,10 @@
+.godot/
+*.tmp
+export/
+builds/
+.venv/
+node_modules/
+# la plantilla de Android y lo que hace tools/fondo/hacer.sh
+android/
+addons/fondo/fondo.aar
+tools/fondo/laminas/

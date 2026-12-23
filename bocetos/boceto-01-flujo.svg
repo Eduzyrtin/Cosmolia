@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#dfe6ee"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="52" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 01 — Flujo de juego</text>
+  <text x="40" y="80" fill="#8b98a8" font-size="15">Una sola escena vertical continua; el estado lo marca la altitud/cámara.</text>
+
+  <g stroke="#dfe6ee" stroke-width="2" fill="none">
+    <!-- Menú -->
+    <rect x="60" y="150" width="150" height="70" rx="10" fill="#16203d"/>
+    <text x="135" y="192" fill="#dfe6ee" font-size="16" text-anchor="middle" stroke="none">Menú</text>
+    <!-- Misión -->
+    <rect x="300" y="150" width="190" height="70" rx="10" fill="#16203d"/>
+    <text x="395" y="185" fill="#dfe6ee" font-size="16" text-anchor="middle" stroke="none">Misión</text>
+    <text x="395" y="205" fill="#8b98a8" font-size="12" text-anchor="middle" stroke="none">mundo continuo</text>
+    <!-- Pausa -->
+    <rect x="300" y="290" width="190" height="56" rx="10" fill="#0b1026" stroke-dasharray="6 5"/>
+    <text x="395" y="324" fill="#8b98a8" font-size="14" text-anchor="middle" stroke="none">Pausa (Esc / botón)</text>
+
+    <!-- Resultados -->
+    <rect x="620" y="120" width="260" height="70" rx="10" fill="#12321f" stroke="#57d364"/>
+    <text x="750" y="150" fill="#57d364" font-size="16" text-anchor="middle" stroke="none">¡Aterrizaje suave!</text>
+    <text x="750" y="172" fill="#8b98a8" font-size="12" text-anchor="middle" stroke="none">puntuación + estrellas</text>
+
+    <rect x="620" y="230" width="260" height="70" rx="10" fill="#3a1414" stroke="#ff4d4d"/>
+    <text x="750" y="260" fill="#ff4d4d" font-size="16" text-anchor="middle" stroke="none">Explosión / choqué</text>
+    <text x="750" y="282" fill="#8b98a8" font-size="12" text-anchor="middle" stroke="none">motivo + reintento</text>
+  </g>
+
+  <g stroke="#dfe6ee" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <line x1="210" y1="185" x2="298" y2="185"/>
+    <line x1="490" y1="170" x2="618" y2="152"/>
+    <line x1="490" y1="200" x2="618" y2="258"/>
+  </g>
+  <!-- loop back -->
+  <path d="M750,300 C750,380 395,400 395,348" stroke="#8b98a8" stroke-width="2" fill="none" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="560" y="392" fill="#8b98a8" font-size="13" text-anchor="middle">Reintentar → vuelve a Misión</text>
+
+  <g font-size="14" fill="#8b98a8">
+    <text x="60" y="450">• Despegue → ascenso → aproximación lunar son fases de una misma escena.</text>
+    <text x="60" y="474">• El HUD y la cámara cambian de "reglas" según la altitud (gravedad, arrastre).</text>
+    <text x="60" y="498">• Sin pantallas de carga: el mundo se desplaza en vertical con parallax.</text>
+  </g>
+</svg>

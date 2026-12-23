@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#dfe6ee"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="46" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 06 — Física (la parte "aprender")</text>
+  <text x="40" y="72" fill="#8b98a8" font-size="15">Integración semi-implícita a dt fijo. El jugador siente T/W, gravedad que decae y arrastre que desaparece.</text>
+
+  <!-- GRAVITY CHART -->
+  <g transform="translate(70,120)">
+    <rect x="0" y="0" width="420" height="300" rx="8" fill="#101830" stroke="#2a3550"/>
+    <!-- axes -->
+    <line x1="50" y1="250" x2="400" y2="250" stroke="#8b98a8" stroke-width="1.5"/>
+    <line x1="50" y1="250" x2="50" y2="30" stroke="#8b98a8" stroke-width="1.5"/>
+    <text x="225" y="285" fill="#8b98a8" font-size="13" text-anchor="middle">altitud h →</text>
+    <text x="20" y="140" fill="#8b98a8" font-size="13" text-anchor="middle" transform="rotate(-90 20 140)">gravedad g</text>
+    <!-- gravity curve g(h)=g0*(R/(R+h))^2 -->
+    <path d="M50,60 C140,70 220,120 300,170 C340,195 370,210 400,220" fill="none" stroke="#ff7a29" stroke-width="3"/>
+    <!-- markers -->
+    <line x1="50" y1="60" x2="50" y2="250" stroke="#2a3550" stroke-dasharray="4 4"/>
+    <text x="58" y="52" fill="#dfe6ee" font-size="12">9,81 m/s² (suelo)</text>
+    <line x1="230" y1="30" x2="230" y2="250" stroke="#2a3550" stroke-dasharray="4 4"/>
+    <text x="236" y="44" fill="#8b98a8" font-size="12">línea de Kármán (100 km): sin arrastre</text>
+    <text x="360" y="205" fill="#8b98a8" font-size="12">→ zona lunar 1,62</text>
+    <circle cx="50" cy="60" r="4" fill="#ff7a29"/><circle cx="400" cy="220" r="4" fill="#ff7a29"/>
+  </g>
+
+  <!-- EQUATIONS -->
+  <g transform="translate(540,120)">
+    <rect x="0" y="0" width="350" height="300" rx="8" fill="#101830" stroke="#2a3550"/>
+    <text x="20" y="34" fill="#dfe6ee" font-size="16" font-weight="700">Modelo (por frame)</text>
+    <g font-family="ui-monospace,monospace" font-size="14" fill="#9ad1ff">
+      <text x="20" y="70">g(h) = g0 · (R/(R+h))²</text>
+      <text x="20" y="100">D = ½·ρ(h)·v²·Cd·A</text>
+      <text x="20" y="130">a = (T − m·g − D) / m</text>
+      <text x="20" y="160">m ← m − ṁ·dt  (combustible)</text>
+      <text x="20" y="190">v ← v + a·dt</text>
+      <text x="20" y="220">x ← x + v·dt</text>
+    </g>
+    <text x="20" y="256" fill="#8b98a8" font-size="13">ρ(h) decae exponencialmente con la altitud;</text>
+    <text x="20" y="276" fill="#8b98a8" font-size="13">en el espacio D=0. En la Luna g=1,62 y no hay D.</text>
+  </g>
+
+  <!-- TEACHING NOTES -->
+  <g font-size="14" fill="#8b98a8">
+    <text x="70" y="460">• Para despegar hace falta T/W &gt; 1: el HUD lo muestra en tiempo real (aprender agestión de combustible).</text>
+    <text x="70" y="484">• Inclinarse da velocidad horizontal: el "gravity turn" aparece solo, sin enseñarlo con texto.</text>
+    <text x="70" y="508">• En la fase lunar no hay arrastre: hay que frenar con el motor o se choca (como el Lunar Lander clásico).</text>
+  </g>
+</svg>

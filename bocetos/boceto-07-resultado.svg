@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="46" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 07 — Pantallas de resultado</text>
+  <text x="40" y="72" fill="#8b98a8" font-size="15">Victoria con desglose de puntuación; derrota con el motivo del choque. Reintento inmediato.</text>
+
+  <!-- WIN -->
+  <g transform="translate(60,120)">
+    <rect x="0" y="0" width="380" height="330" rx="14" fill="#101830" stroke="#57d364" stroke-width="2"/>
+    <text x="190" y="48" fill="#57d364" font-size="22" font-weight="700" text-anchor="middle">¡Aterrizaje suave!</text>
+    <!-- stars -->
+    <g fill="#ffd23d">
+      <path d="M150,80 l8,16 18,3 -13,13 3,18 -16,-8 -16,8 3,-18 -13,-13 18,-3 z"/>
+      <path d="M190,80 l8,16 18,3 -13,13 3,18 -16,-8 -16,8 3,-18 -13,-13 18,-3 z"/>
+      <path d="M230,80 l8,16 18,3 -13,13 3,18 -16,-8 -16,8 3,-18 -13,-13 18,-3 z" opacity="0.25"/>
+    </g>
+    <g font-size="14" fill="#dfe6ee">
+      <text x="40" y="150">Combustible restante</text><text x="340" y="150" text-anchor="end" fill="#57d364">+420</text>
+      <text x="40" y="180">Velocidad de impacto 1,2 m/s</text><text x="340" y="180" text-anchor="end" fill="#57d364">+300</text>
+      <text x="40" y="210">Precisión (dist. a la plataforma)</text><text x="340" y="210" text-anchor="end" fill="#57d364">+200</text>
+      <line x1="40" y1="228" x2="340" y2="228" stroke="#2a3550"/>
+      <text x="40" y="252" font-weight="700">Total</text><text x="340" y="252" text-anchor="end" font-weight="700" fill="#57d364">920</text>
+    </g>
+    <g>
+      <rect x="40" y="276" width="140" height="36" rx="8" fill="#16203d" stroke="#2a3550"/>
+      <text x="110" y="300" fill="#dfe6ee" font-size="14" text-anchor="middle">Reintentar</text>
+      <rect x="200" y="276" width="140" height="36" rx="8" fill="#16203d" stroke="#2a3550"/>
+      <text x="270" y="300" fill="#dfe6ee" font-size="14" text-anchor="middle">Menú</text>
+    </g>
+  </g>
+
+  <!-- LOSE -->
+  <g transform="translate(520,120)">
+    <rect x="0" y="0" width="380" height="330" rx="14" fill="#101830" stroke="#ff4d4d" stroke-width="2"/>
+    <text x="190" y="48" fill="#ff4d4d" font-size="22" font-weight="700" text-anchor="middle">Has chocado</text>
+    <text x="190" y="80" fill="#8b98a8" font-size="14" text-anchor="middle">motivo: velocidad vertical 34 m/s</text>
+    <!-- explosion hint -->
+    <g transform="translate(190,150)">
+      <circle r="26" fill="#ff7a29" opacity="0.9"/>
+      <circle r="14" fill="#ffd23d"/>
+      <g stroke="#ff7a29" stroke-width="3">
+        <line x1="0" y1="-34" x2="0" y2="-46"/><line x1="0" y1="34" x2="0" y2="46"/>
+        <line x1="-34" y1="0" x2="-46" y2="0"/><line x1="34" y1="0" x2="46" y2="0"/>
+      </g>
+    </g>
+    <g font-size="14" fill="#8b98a8">
+      <text x="40" y="230">Motivos posibles:</text>
+      <text x="40" y="252">• demasiada velocidad de impacto</text>
+      <text x="40" y="272">• inclinación mayor al umbral</text>
+      <text x="40" y="292">• sin combustible cayendo</text>
+    </g>
+    <g>
+      <rect x="40" y="300" width="0" height="0" fill="none"/>
+    </g>
+  </g>
+
+  <g font-size="14" fill="#8b98a8">
+    <text x="60" y="490">• El motivo del choque enseña qué corregir (más frenada, menos inclinación, no gastar todo el combustible).</text>
+    <text x="60" y="514">• Reintentar reinicia la misión al instante, sin pantallas de carga.</text>
+  </g>
+</svg>

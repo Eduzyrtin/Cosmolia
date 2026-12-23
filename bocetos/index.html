@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bocetos — Tierra → Luna</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b1026; color: #dfe6ee; font-family: system-ui, Segoe UI, Roboto, sans-serif; }
+  header { padding: 24px 32px 8px; }
+  h1 { margin: 0 0 6px; font-size: 26px; }
+  header p { margin: 0; color: #8b98a8; }
+  main { display: grid; grid-template-columns: 1fr; gap: 28px; padding: 24px 32px 64px; max-width: 1100px; margin: 0 auto; }
+  figure { margin: 0; background: #101830; border: 1px solid #2a3550; border-radius: 14px; padding: 16px; }
+  figure img, figure object { width: 100%; height: auto; display: block; border-radius: 8px; }
+  figcaption { margin-top: 10px; color: #8b98a8; font-size: 14px; }
+  figcaption b { color: #dfe6ee; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Bocetos — «Tierra → Luna»</h1>
+  <p>Demo de físicas: despegue, ascenso y aterrizaje lunar. Godot 4 · Android / Windows / Linux.</p>
+</header>
+<main>
+  <figure>
+    <object type="image/svg+xml" data="boceto-00-paleta.svg"></object>
+    <figcaption><b>00 · Paleta y estilo.</b> Colores base y enfoque visual (pixel-art limpio, Kenney CC0).</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-01-flujo.svg"></object>
+    <figcaption><b>01 · Flujo de juego.</b> Menú → misión continua → victoria/derrota → reintento.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-02-mundo.svg"></object>
+    <figcaption><b>02 · Mundo continuo vertical.</b> Viewport del jugador + franja-mundo con sus bandas y parallax.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-03-stacking.svg"></object>
+    <figcaption><b>03 · Sprite stacking.</b> Cohete ensamblado con sprites apilados y orden Z/scroll de cada capa.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-04-android.svg"></object>
+    <figcaption><b>04 · Controles Android.</b> Botones táctiles en apaisado: girar y empuje (mantener).</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-05-pc.svg"></object>
+    <figcaption><b>05 · Controles PC.</b> Teclado: W/↑ empuje, A/D o ←/→ girar, Esc pausa, R reintentar.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-06-fisica.svg"></object>
+    <figcaption><b>06 · Física.</b> Gravedad que decae con la altitud, arrastre atmosférico y modelo a integrar.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-07-resultado.svg"></object>
+    <figcaption><b>07 · Resultado.</b> Pantallas de victoria (puntuación) y derrota (motivo del choque).</figcaption>
+  </figure>
+
+  <h2 style="margin:24px 0 0;color:#ffe9c4;font-size:20px">Estilo «dorados cálidos sobre negro» (referencia del propietario)</h2>
+  <p style="color:#8b98a8;margin:6px 0 0">Generados proceduralmente por <code>generar_estilo.py</code>; cada uno tiene también un PNG junto al SVG.</p>
+  <figure>
+    <object type="image/svg+xml" data="boceto-08-estilo.svg"></object>
+    <figcaption><b>08 · Estudio de estilo.</b> Polvo de estrellas, cúmulos volumétricos, siluetas de campo, reflejo en el agua, viñeta y grano.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-09-mundo-estilo.svg"></object>
+    <figcaption><b>09 · Viewport del juego en el estilo.</b> Cohete con estela dorada, mar de nubes, planeta con anillo, luna y HUD cálido.</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-10-paleta-calida.svg"></object>
+    <figcaption><b>10 · Paleta y técnicas.</b> Colores del estilo y cómo reproducirlo en Godot (partículas, bloom, grano, siluetas).</figcaption>
+  </figure>
+  <figure>
+    <object type="image/svg+xml" data="boceto-11-aterrizaje.svg"></object>
+    <figcaption><b>11 · In-game: aterrizaje lunar.</b> Segunda vista de juego en el estilo: Tierra colgada, polvo galáctico, superficie lunar cálida y plataforma con luces.</figcaption>
+  </figure>
+</main>
+</body>
+</html>

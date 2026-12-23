@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <rect width="960" height="540" fill="#0b1026"/>
+  <text x="40" y="52" fill="#dfe6ee" font-size="26" font-weight="700">Boceto 00 — Paleta y estilo visual</text>
+  <text x="40" y="80" fill="#8b98a8" font-size="15">Look pixel-art limpio (Kenney CC0). Paleta oscura para que resalten llama, Tierra y Luna.</text>
+
+  <!-- Swatches -->
+  <g font-size="14" fill="#dfe6ee">
+    <!-- row 1 -->
+    <rect x="40"  y="120" width="120" height="80" rx="8" fill="#0b1026" stroke="#2a3550"/>
+    <text x="40" y="222">#0b1026</text><text x="40" y="240" fill="#8b98a8">Fondo espacio</text>
+    <rect x="190" y="120" width="120" height="80" rx="8" fill="#16203d"/>
+    <text x="190" y="222">#16203d</text><text x="190" y="240" fill="#8b98a8">Atmósfera alta</text>
+    <rect x="340" y="120" width="120" height="80" rx="8" fill="#274b8f"/>
+    <text x="340" y="222">#274b8f</text><text x="340" y="240" fill="#8b98a8">Cielo azul</text>
+    <rect x="490" y="120" width="120" height="80" rx="8" fill="#3d7edb"/>
+    <text x="490" y="222">#3d7edb</text><text x="490" y="240" fill="#8b98a8">Tierra (mar)</text>
+    <rect x="640" y="120" width="120" height="80" rx="8" fill="#3fbf6f"/>
+    <text x="640" y="222">#3fbf6f</text><text x="640" y="240" fill="#8b98a8">Tierra (tierra)</text>
+
+    <!-- row 2 -->
+    <rect x="40"  y="290" width="120" height="80" rx="8" fill="#c9c9c9"/>
+    <text x="40" y="392">#c9c9c9</text><text x="40" y="410" fill="#8b98a8">Luna / suelo</text>
+    <rect x="190" y="290" width="120" height="80" rx="8" fill="#ff7a29"/>
+    <text x="190" y="392">#ff7a29</text><text x="190" y="410" fill="#8b98a8">Llama / empuje</text>
+    <rect x="340" y="290" width="120" height="80" rx="8" fill="#ffd23d"/>
+    <text x="340" y="392">#ffd23d</text><text x="340" y="410" fill="#8b98a8">Acentos / avisos</text>
+    <rect x="490" y="290" width="120" height="80" rx="8" fill="#ff4d4d"/>
+    <text x="490" y="392">#ff4d4d</text><text x="490" y="410" fill="#8b98a8">Peligro / choque</text>
+    <rect x="640" y="290" width="120" height="80" rx="8" fill="#57d364"/>
+    <text x="640" y="392">#57d364</text><text x="640" y="410" fill="#8b98a8">Éxito / aterrizaje</text>
+  </g>
+
+  <!-- Notes -->
+  <g font-size="14" fill="#8b98a8">
+    <text x="40" y="450">• HUD en blanco azulado (#9ad1ff) sobre fondo oscuro, siempre legible.</text>
+    <text x="40" y="474">• La llama escala con el empuje: más empuje = sprite más grande y brillante.</text>
+    <text x="40" y="498">• Capas de parallax: estrellas (lento) → Tierra (medio) → nubes (rápido) → cohete (cámara).</text>
+  </g>
+</svg>
