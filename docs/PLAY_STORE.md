@@ -11,9 +11,9 @@ Paquete `com.sanabria.cosmolia` · móvil y tableta · ficha en [`fastlane/metad
   capturas.
 - **23-dic-2026**: AAB de la 1.0 (versionCode 1) probado en el emulador (Android 17), firmado y publicado en **pruebas internas**.
 - La página de privacidad está publicada desde el 23-dic-2026.
-- **23-dic-2026**: formularios de la consola, precio (de pago) y los 173 países de ShaderVulkan y Cathode, puestos. La 1.0 está
-  **enviada a revisión** para producción. La publicación gestionada está desactivada: al aprobarla Google, sale sola.
-- **Falta**: que Google la apruebe y probarla en un móvil (en pruebas internas no había testers elegidos).
+- **23-dic-2026**: formularios de la consola, precio (de pago) y los 173 países de ShaderVulkan y Cathode, puestos. La 1.0 se
+  envió a revisión y ese mismo día quedó **publicada en producción**. También está en GitHub (Releases).
+- **Falta**: probarla en un móvil. La publicación gestionada está desactivada: cada versión sale sola al aprobarla Google.
 
 ## Qué subir y dónde (Play Console › Crecimiento › Presencia en la tienda › Ficha principal)
 
